@@ -1,6 +1,6 @@
 Welcome to the Music-Flower wiki!
 
-회의 일정
+## 회의 일정
 시간	내용
 09:00	오늘 일정 및 이슈 공유
 13:00	중간 회의
