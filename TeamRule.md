@@ -10,10 +10,24 @@
 1. 본문은 50자마다 줄을 바꿔주세요.
 1. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
 
+태그이름|설명
+|--|--|
+Feat|새로운 기능을 추가할 경우
+Fix|버그를 고친 경우
+Design|CSS 등 사용자 UI 디자인 변경
+!BREAKING CHANGE|커다란 API 변경의 경우
+!HOTFIX|급하게 치명적인 버그를 고치는 경우
+Refactor|코드 리팩토링
+Comment|필요한 주석 추가 및 변경
+Docs|문서를 수정한 경우
+Chore|빌드 테스트 업데이트, 패키지 매니저를 설정하는 경우
+Rename|파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우
+Remove|파일 혹은 폴더를 삭제하는 작업만 수행한 경우
+
 * 예시
 ```
-Feat: Add get data api function
-!BREAKING CHANGE: change API arguments
+[Client] Add: #2 landing page
+[Server] !BREAKING CHANGE: #5 change API arguments
 ```
 # Lint 규칙 
 * semistandard 를 따릅니다. 
