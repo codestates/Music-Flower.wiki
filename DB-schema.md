@@ -1,3 +1,4 @@
 # DB schema 
 
-![image](https://user-images.githubusercontent.com/69344905/156115974-d136d52a-2209-409d-8569-a078904e737e.png)
+![Untitled](https://user-images.githubusercontent.com/91522788/156703794-4812518f-05d3-465b-aa17-916e85cbd716.png)
+
