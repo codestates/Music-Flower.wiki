@@ -88,7 +88,7 @@ hotfix	|	hotfix/이슈번호 hotfix/#911		|메인에 병합 |
 ----
 # 📀 버전 setting
 
-## Front-end
+## 💿Front-end
 ![im hot](https://img.shields.io/badge/nodejs-v16.13.0-red) 
 <br>
 <img src="https://img.shields.io/badge/npm- 8.1.0-blue" alt="u cool"> 
@@ -96,7 +96,7 @@ hotfix	|	hotfix/이슈번호 hotfix/#911		|메인에 병합 |
 <img src="https://img.shields.io/badge/prettier-9.3.0-yellow" alt="u cool">
 
 
-## Back-end
+## 💿Back-end
 ![im hot](https://img.shields.io/badge/nodejs-v16.13.0-red) 
 <br>
 <img src="https://img.shields.io/badge/npm- 8.1.0-blue" alt="u cool"> 
