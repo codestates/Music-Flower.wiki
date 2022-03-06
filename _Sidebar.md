@@ -2,7 +2,7 @@
 
 - 팀
   - [worklog](https://github.com/codestates/Music-Flower/wiki/Worklog)
-  - [팀룰](https://github.com/codestates/Music-Flower/wiki/TeamRule)
+  - [팀룰](https://github.com/codestates/Music-Flower/wiki/%F0%9F%9B%A0TeamRule%F0%9F%9B%A0)
 - [기획]()
   - [Requirements](https://github.com/codestates/Music-Flower/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Music-Flower/wiki/DB-schema)
