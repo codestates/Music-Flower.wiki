@@ -1,5 +1,7 @@
 ## 랜딩페이지
-![스크린샷 2022-03-02 오후 6 30 54](file:///var/folders/mn/740qwz8n0gvgxh9z1wbhy7vm0000gn/T/TemporaryItems/NSIRD_screencaptureui_pPTMPg/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-03-10%2013.12.58.png)
+![스크린샷 2022-03-02 오후 6 30 54](https://user-images.githubusercontent.com/91464689/156334635-26a6c929-b624-4fcb-a778-6c525eceb4c8.png)
+<img width="267" alt="스크린샷 2022-03-10 13 11 32" src="https://user-images.githubusercontent.com/90957389/157587503-d736d146-931a-404a-9e28-77c11f2cac64.png">
+<img width="267" alt="스크린샷 2022-03-10 13 11 32" src="https://user-images.githubusercontent.com/90957389/157587847-ac2a1dc3-1539-4d69-b344-26f7e406ab20.png">
 
 ## 로그인 페이지
 ![스크린샷 2022-03-02 오후 6 31 06](https://user-images.githubusercontent.com/91464689/156334680-03799937-9e98-4d72-8b5c-644f4a53a1db.png)
