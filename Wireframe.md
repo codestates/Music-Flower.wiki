@@ -1,6 +1,4 @@
 ## 랜딩페이지
-![스크린샷 2022-03-02 오후 6 30 54](https://user-images.githubusercontent.com/91464689/156334635-26a6c929-b624-4fcb-a778-6c525eceb4c8.png)
-<img width="267" alt="스크린샷 2022-03-10 13 11 32" src="https://user-images.githubusercontent.com/90957389/157587503-d736d146-931a-404a-9e28-77c11f2cac64.png">
 <img width="267" alt="스크린샷 2022-03-10 13 11 32" src="https://user-images.githubusercontent.com/90957389/157587847-ac2a1dc3-1539-4d69-b344-26f7e406ab20.png">
 
 ## 로그인 페이지
