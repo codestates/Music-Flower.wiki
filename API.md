@@ -36,8 +36,7 @@
 <summary> Music </summary>
 <div markdown="1">
 
-![image](https://user-images.githubusercontent.com/69344905/157607629-ec8ceb93-0aa6-4a9b-9d8d-b00a1d5a4455.png)
-
+![image](https://user-images.githubusercontent.com/69344905/157608959-2801135d-45e5-4a24-9b5e-68fac704ce05.png)
 </div>
 </details>
 
