@@ -1,5 +1,6 @@
 # 프로젝트 소개 
-![image](https://user-images.githubusercontent.com/69344905/156879205-1ab47e11-b454-4d2d-9a41-61e82d15b79a.png)
+![156879205-1ab47e11-b454-4d2d-9a41-61e82d15b79a](https://user-images.githubusercontent.com/91464689/157590945-3ba79510-a5da-472a-a8c1-71f3e7172632.png)
+
 
 # 팀명 : Musicker 
 
