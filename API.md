@@ -1,4 +1,4 @@
-[API DOCS](https://https://app.gitbook.com/o/LRakOsh6mYykzxRI0iij/s/6ifJhZJO4cHtLy9o0WiG/reference/music-flower-server)
+[API DOCS](https://app.gitbook.com/o/LRakOsh6mYykzxRI0iij/s/6ifJhZJO4cHtLy9o0WiG/reference/music-flower-server)
 ※ 위와같이 링크를 넣게 될 경우, 반드시 "접근권한"을 공개로 해주셔야 합니다.
 
 ## User
