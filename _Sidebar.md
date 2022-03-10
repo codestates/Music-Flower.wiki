@@ -14,5 +14,7 @@
   - [FlowChart](https://github.com/codestates/Music-Flower/wiki/Flow-Chart)
 - [기술 레퍼런스](https://github.com/codestates/Music-Flower/wiki/References)
   
+-Tech
+ - stack
 
  
