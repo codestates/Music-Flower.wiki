@@ -5,16 +5,28 @@
 <summary> User</summary>
 <div markdown="1">
 
-![user](https://user-images.githubusercontent.com/91522788/156551919-2e477d57-0281-4440-a1c3-f88386eb803a.PNG)
+![image](https://user-images.githubusercontent.com/69344905/157597187-87ebef69-21b5-4c66-a5ec-8f6b99279223.png)
+ <br>
+![image](https://user-images.githubusercontent.com/69344905/157597330-ea129593-3627-43f3-8025-823270a9436d.png)
+![image](https://user-images.githubusercontent.com/69344905/157597424-b0b0dba6-eb26-4610-8f21-4788ccb1bd01.png)
+![image](https://user-images.githubusercontent.com/69344905/157597474-dde812e8-5293-4f8c-ab88-10eafa7ed160.png)
 
+
+  
 </div>
 </details>
 
 <details>
 <summary> Post</summary>
 <div markdown="1"> 
+ 
+![image](https://user-images.githubusercontent.com/69344905/157607125-6362c5b3-d60e-43e2-8c14-bdb7f5560346.png)
 
-![post](https://user-images.githubusercontent.com/91522788/156551609-1cd32fff-051b-4b55-b8c0-11a776e1105f.PNG)
+![image](https://user-images.githubusercontent.com/69344905/157607284-5f35ea4f-c070-4fba-b40c-f8b255e9cd54.png)
+
+![image](https://user-images.githubusercontent.com/69344905/157607358-a545365a-a791-47cf-9ffd-3ebb0b2fd5d3.png)
+
+![image](https://user-images.githubusercontent.com/69344905/157607460-07ffc928-7b8a-4c50-8628-46ac8ea84f88.png)
 
 </div>
 </details>
@@ -24,7 +36,7 @@
 <summary> Music </summary>
 <div markdown="1">
 
-이미지삽입
+![image](https://user-images.githubusercontent.com/69344905/157607629-ec8ceb93-0aa6-4a9b-9d8d-b00a1d5a4455.png)
 
 </div>
 </details>
