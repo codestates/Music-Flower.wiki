@@ -1,8 +1,8 @@
 - [홈](https://github.com/codestates/Music-Flower/wiki)
 
 - 팀
-  - [🧑👩](https://github.com/codestates/Music-Flower/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB)
-  - [팀룰](https://github.com/codestates/Music-Flower/wiki/%F0%9F%9B%A0TeamRule%F0%9F%9B%A0)
+  - [Developers](https://github.com/codestates/Music-Flower/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB)
+  - [Team Rule](https://github.com/codestates/Music-Flower/wiki/%F0%9F%9B%A0TeamRule%F0%9F%9B%A0)
 - Tech
   - [stack](https://github.com/codestates/Music-Flower/wiki/%F0%9F%9B%A0)
 - [기획]()
