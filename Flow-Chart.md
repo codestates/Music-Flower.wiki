@@ -1,7 +1,3 @@
 # FlowChart
-## Client-Side flow chart[STATIC]
-![Flowchart Template](https://user-images.githubusercontent.com/91522788/156368312-428448a1-5a31-4a3a-b255-7ce612f4689d.jpg)
-
-
-## Server-Side flow chart[STATIC]
-https://miro.com/app/board/uXjVOIypGdg=/?invite_link_id=676896466776
+[플로우차트 보기](https://miro.com/app/board/uXjVOIypGdg=/?invite_link_id=532985310620)
+![Flowchart Template](https://user-images.githubusercontent.com/91522788/157575344-f695ba28-68af-4e19-b432-513dd5a1ea3c.jpg)
