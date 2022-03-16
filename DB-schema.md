@@ -1,7 +1,7 @@
 # DB schema 
-[DB Schema 보러가기](https://dbdiagram.io/d/62240ce254f9ad109a671ed6)
+[DB Schema 보러가기](https://dbdiagram.io/d/621dbb1354f9ad109a37fda9)
 
-![dbschema](https://user-images.githubusercontent.com/91522788/157567707-84c74774-9d57-413b-b59d-b4d4449bb78f.png)
+![dbschema](https://user-images.githubusercontent.com/69344905/158527360-0d762ca9-1bc6-4227-bb34-56bac1293e13.png))
 
 
 
